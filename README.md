@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on Data processing<br>I am looking to collaborate on Ai integration<br>I am currently learning Async Patterns.
+I am currently working on Data processing.<br>I am looking to collaborate on Ai integration.<br>I am currently learning Async Patterns.
 
 
 # 💻 Tech Stack:
